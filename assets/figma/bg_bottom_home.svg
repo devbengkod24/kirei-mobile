@@ -1,0 +1,16 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="391" height="214" viewBox="0 0 391 214" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Frame 1000003723" clip-path="url(#clip0_0_31)">
+<rect width="391" height="214" fill="url(#paint0_linear_0_31)"/>
+<circle id="Brand orbit" cx="35" cy="116.333" r="79.25" stroke-width="1.5" stroke="#B2C2EC"/>
+<circle id="Brand orbit_2" cx="49" cy="130.333" r="109.25" stroke-width="1.5" stroke="#B2C2EC"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_31" x1="195.5" y1="214" x2="195.5" y2="0" gradientUnits="userSpaceOnUse">
+<stop stop-color="#CEDDFF"/>
+<stop offset="1" stop-color="white"/>
+</linearGradient>
+<clipPath id="clip0_0_31">
+<rect width="391" height="214" fill="white"/>
+</clipPath>
+</defs>
+</svg>
